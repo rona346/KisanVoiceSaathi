@@ -16,8 +16,9 @@ export function ConversationHistory({
           const entryTitle =
             copy.advisoryCategories?.[item.advisory.category] ||
             item.advisory.title;
-          const entryDisclaimer =
-            copy.demoDisclaimer || item.advisory.disclaimer;
+          const entryDisclaimer = item.advisory.is_demo_data
+            ? copy.demoDisclaimer || item.advisory.disclaimer
+            : item.advisory.disclaimer;
 
           return (
             <article key={item.id} className="history-card">

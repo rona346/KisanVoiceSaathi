@@ -32,7 +32,9 @@ export function AdvisoryCard({
 
   const advisoryTitle =
     copy.advisoryCategories?.[advisory.category] || advisory.title;
-  const advisoryDisclaimer = copy.demoDisclaimer || advisory.disclaimer;
+  const advisoryDisclaimer = advisory.is_demo_data
+    ? copy.demoDisclaimer || advisory.disclaimer
+    : advisory.disclaimer;
 
   const ttsNotice = !isSpeechSupported
     ? copy.ttsUnsupportedMsg
