@@ -2,7 +2,7 @@
 
 A lightweight, mobile-first full-stack prototype for a voice-first agricultural assistant designed for farmers.
 
-Built for **Wispr × Scaler** and **BUILD 2036 — Hack2skill**.
+Built for **Scaler × Wispr Flow**.
 
 ## Live Demo
 
